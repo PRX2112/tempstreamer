@@ -1,0 +1,26 @@
+{
+  "name": "tempstreamer",
+  "version": "1.0.0",
+  "description": "Lightweight free serverless API for file upload and delete using @vercel/blob",
+  "main": "api/upload.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "test-server": "node test_server.js"
+  },
+  "keywords": [
+    "vercel",
+    "blob",
+    "serverless",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/blob": "^0.23.4",
+    "busboy": "^1.6.0"
+  },
+  "devDependencies": {
+    "vercel": "^37.0.0"
+  }
+}
